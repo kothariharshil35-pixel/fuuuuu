@@ -1,0 +1,6 @@
+{
+  "name": "Alder & Loom — Furniture Catalogue",
+  "description": "Made-to-order solid American walnut, white oak, and Belgian linen furniture catalogue with interactive filtering, finish swatches, spec inspection, and workshop quote list.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
